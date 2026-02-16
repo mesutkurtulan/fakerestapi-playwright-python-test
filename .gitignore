@@ -1,0 +1,42 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# =========================
+# Pytest
+# =========================
+.pytest_cache/
+htmlcov/
+coverage.xml
+*.cover
+*.log
+
+# =========================
+# Playwright
+# =========================
+playwright-report/
+test-results/
+trace.zip
+
+# =========================
+# IDE
+# =========================
+.idea/
+.vscode/
+
+# ========================
